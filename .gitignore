@@ -221,3 +221,39 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project datasets
+data/
+
+# Trained models and checkpoints
+models/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Cached embeddings and intermediate files
+cache/
+*.npy
+*.npz
+*.pkl
+
+# Prediction results
+outputs/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and credentials
+.env
+.env.*
+kaggle.json
+
+# OS-specific files
+.DS_Store
+Thumbs.db
