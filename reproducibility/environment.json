@@ -1,0 +1,23 @@
+{
+    "python": "3.10.20",
+    "platform": "Linux-6.12.120-145.219.amzn2023.x86_64-x86_64-with-glibc2.34",
+    "pytorch": "2.10.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA L4",
+    "bf16_supported": true,
+    "seed": 42,
+    "packages": {
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "scipy": "1.15.2",
+        "scikit-learn": "1.7.2",
+        "torch": "2.10.0+cu128",
+        "transformers": "5.20.2",
+        "tokenizers": "0.23.3",
+        "safetensors": "0.8.0",
+        "huggingface-hub": "2.8.0",
+        "lightgbm": "4.6.0",
+        "tqdm": "4.70.0",
+        "matplotlib": "3.10.9"
+    }
+}
